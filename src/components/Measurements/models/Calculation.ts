@@ -83,6 +83,24 @@ export const CALCULATION_TYPES = [
         needsHeight: false,
     },
     {
+        slug: 'BODY_WATER',
+        unit: '%',
+        params: [],
+        needsHeight: false,
+    },
+    {
+        slug: 'BONE_MASS',
+        unit: 'kg',
+        params: [],
+        needsHeight: false,
+    },
+    {
+        slug: 'PROTEIN',
+        unit: '%',
+        params: [],
+        needsHeight: false,
+    },
+    {
         slug: 'ONE_RM_TOTAL',
         unit: 'kg',
         params: [

@@ -55,6 +55,19 @@ describe('the calculation table', () => {
         expect(missingParams(bmi, {})).toStrictEqual([]);
     });
 
+    test('derived body composition needs no parameters and no height', () => {
+        for (const slug of ['BODY_WATER', 'BONE_MASS', 'PROTEIN']) {
+            const type = calculationType(slug)!;
+
+            expect(type.params).toStrictEqual([]);
+            expect(type.needsHeight).toBe(false);
+            expect(missingParams(type, {})).toStrictEqual([]);
+        }
+        expect(calculationType('BODY_WATER')!.unit).toBe('%');
+        expect(calculationType('BONE_MASS')!.unit).toBe('kg');
+        expect(calculationType('PROTEIN')!.unit).toBe('%');
+    });
+
     test('the source of a ratio has to be a length', () => {
         const param = calculationType('WHTR')!.params[0];
 

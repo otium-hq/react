@@ -478,12 +478,18 @@
             "names": {
                 "BMI": "BMI",
                 "WHTR": "Waist to height ratio",
+                "BODY_WATER": "Body water",
+                "BONE_MASS": "Bone mass",
+                "PROTEIN": "Protein",
                 "ONE_REP_MAX": "One-rep max",
                 "ONE_RM_TOTAL": "One-rep max total"
             },
             "descriptions": {
                 "BMI": "From your body weight and the height in your profile",
-                "WHTR": "From {{category}} and the height in your profile"
+                "WHTR": "From {{category}} and the height in your profile",
+                "BODY_WATER": "73% of your lean body mass, from your body weight and body fat",
+                "BONE_MASS": "4.2% of your lean body mass, from your body weight and body fat",
+                "PROTEIN": "19.4% of your lean body mass, from your body weight and body fat"
             },
             "params": {
                 "category_id": "Source category",
